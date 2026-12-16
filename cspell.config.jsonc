@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json",
+  "version": "0.2",
+  // The posts are written in Japanese, which cspell leaves alone; what it reads is the English in
+  // them: the code, the commands and the names. The names live in .cspell/words.txt.
+  "language": "en-GB,en",
+  "dictionaries": [
+    "typescript",
+    "node",
+    "npm",
+    "softwareTerms",
+    "html",
+    "css",
+    "bash",
+    "sql",
+    "python",
+    "go",
+    "rust",
+    "java",
+    "project-words",
+  ],
+  "dictionaryDefinitions": [
+    { "name": "project-words", "path": "./.cspell/words.txt", "addWords": true },
+  ],
+  "useGitignore": true,
+  "ignorePaths": ["node_modules", "bun.lock", "**/*.svg", "**/*.png", ".cspell/words.txt"],
+  "ignoreRegExpList": ["/[0-9a-f]{7,}/g", "Urls", "Base64", "HexValues"],
+}

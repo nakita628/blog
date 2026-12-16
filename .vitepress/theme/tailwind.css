@@ -1,0 +1,9 @@
+/* No preflight: the VitePress default theme provides its own base styles */
+@layer theme, base, components, utilities;
+
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+/* Dot-directories are excluded from automatic source detection */
+@source '../components';
+@source '../features';

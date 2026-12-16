@@ -1,0 +1,18 @@
+{
+  // Markdown of the blog: the posts, the pages and the README.
+  "config": {
+    "default": true,
+    // oxfmt lays the text out; line length and the table shape are its call, not this linter's.
+    "MD013": false,
+    // The same heading is repeated on purpose where two sections mirror each other.
+    "MD024": { "siblings_only": true },
+    // Every page names its title in the front matter and again as its one `#` heading.
+    "MD025": { "front_matter_title": "" },
+    // A Makefile recipe is indented with a tab; that is its syntax.
+    "MD010": { "ignore_code_languages": ["Makefile", "makefile", "make"] },
+    // Inline HTML carries the Vue components (<X />, <YouTube />, <Tags />) and `&emsp;`.
+    "MD033": false,
+  },
+  "globs": ["**/*.md"],
+  "ignores": ["**/node_modules/**", ".vitepress/dist/**", ".vitepress/cache/**"],
+}

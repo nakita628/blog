@@ -1,0 +1,84 @@
+{
+  "filters": {
+    "comments": true,
+    "allowlist": {
+      "allow": ["/^:::tabs[\\s\\S]*?^:::$/m", "/^:::.*$/m"]
+    }
+  },
+  "rules": {
+    "preset-ja-technical-writing": {
+      "no-exclamation-question-mark": {
+        "allowFullWidthQuestion": true
+      },
+      "max-kanji-continuous-len": {
+        "max": 6,
+        "allow": ["法学部法律学科卒業", "独立開発可能性", "都市別気象観測", "構造的部分型付"]
+      }
+    },
+    "preset-ja-spacing": {
+      "ja-space-between-half-and-full-width": {
+        "space": "always",
+        "exceptPunctuation": true
+      },
+      "ja-space-around-code": {
+        "before": true,
+        "after": true
+      },
+      "ja-space-around-link": {
+        "before": true,
+        "after": true
+      },
+      "ja-no-space-between-full-width": false
+    },
+    "@textlint-ja/preset-ai-writing": true,
+    "@textlint-ja/no-synonyms": true,
+    "ja-hiragana-keishikimeishi": true,
+    "ja-hiragana-fukushi": true,
+    "ja-hiragana-hojodoushi": true,
+    "prefer-tari-tari": true,
+    "no-mixed-zenkaku-and-hankaku-alphabet": true,
+    "ja-no-inappropriate-words": true,
+    "terminology": {
+      "defaultTerms": false,
+      "terms": [
+        "JavaScript",
+        "TypeScript",
+        "GitHub",
+        ["Node\\.?js", "Node.js"],
+        "VitePress",
+        "Prisma",
+        "PostgreSQL",
+        "MySQL",
+        "SQLite",
+        "Docker",
+        "Dockerfile",
+        "YouTube",
+        ["VS ?Code", "Visual Studio Code"],
+        "OpenAPI",
+        "Zod",
+        "Hono",
+        "React",
+        "Biome",
+        "Bun",
+        "Vite",
+        "Vitest",
+        "Tailwind CSS",
+        "Cloudflare",
+        "Drizzle",
+        "Mermaid",
+        "PlantUML",
+        "npm",
+        "pnpm",
+        "ESLint",
+        "Prettier",
+        "Markdown",
+        "JSON",
+        "YAML",
+        "HTML",
+        "API",
+        "SQL",
+        "URL"
+      ]
+    }
+  }
+}
