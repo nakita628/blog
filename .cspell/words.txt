@@ -1,5 +1,6 @@
 adipiscing
 amet
+arktype
 bunx
 byou
 charcol
@@ -85,9 +86,11 @@ textlint
 Tomisuke
 tsgolint
 tsyringe
+typebox
 Typesafe
 unixepoch
 varcharcol
+wakusei
 YAPC
 yomi
 zenkaku
