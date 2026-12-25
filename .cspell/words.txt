@@ -47,6 +47,7 @@ MULTIPOLYGON
 mychartest
 mysqld
 mytable
+nakita
 natto
 nonintegers
 nyukin
@@ -79,6 +80,7 @@ subsecond
 sudachi
 Suica
 takibi
+takibiapi
 tari
 tarou
 testdata
@@ -96,3 +98,4 @@ yomi
 zenkaku
 Zenn
 Zodios
+zopy
