@@ -1,14 +1,19 @@
 adipiscing
 amet
 arktype
+bazelignore
+bazelrc
+bazelversion
 bunx
 byou
+bzlmod
 charcol
 codegen
 concated
 Datas
 defmodule
 defp
+djangoer
 Dvoraker
 ecto
 elit
@@ -19,6 +24,7 @@ fehguy
 fukushi
 genhtml
 GEOMETRYCOLLECTION
+gorm
 goukakusha
 Hammerspoon
 hankaku
@@ -49,6 +55,7 @@ mysqld
 mytable
 nakita
 natto
+nolegacy
 nonintegers
 nyukin
 oldmousepos
@@ -63,6 +70,7 @@ reflog
 resa
 resb
 rhinobase
+runfiles
 saaho
 safeql
 Satou
@@ -73,7 +81,9 @@ Shouhin
 Shukei
 shukin
 skinparam
+skylib
 Slidev
+srcs
 SRID
 startuml
 subsecond
