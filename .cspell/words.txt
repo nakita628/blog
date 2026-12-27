@@ -1,6 +1,7 @@
 adipiscing
 amet
 arktype
+asteasolutions
 bazelignore
 bazelrc
 bazelversion
@@ -86,6 +87,7 @@ Slidev
 srcs
 SRID
 startuml
+stringbool
 subsecond
 sudachi
 Suica
